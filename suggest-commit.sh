@@ -25,11 +25,10 @@ RESPONSE=$(curl -s https://api.openai.com/v1/chat/completions \
   -H "Authorization: Bearer $OPENAI_API_TOKEN" \
   -H "Content-Type: application/json" \
   -d "$(jq -n \
-    --arg model "gpt-4" \
+    --arg model "gpt-5-mini" \
     --arg prompt "$(echo "$ENCODED_DIFF" | base64 --decode | sed 's/"/\\"/g')" \
     '{
       model: $model,
-      temperature: 0.5,
       messages: [
         {
           role: "system",

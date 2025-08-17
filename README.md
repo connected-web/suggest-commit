@@ -1,5 +1,7 @@
 # Suggest Commit
 
+This script suggests a commit message based on the changes in your Git repository using OpenAI's ChatGPT API.
+
 Usage:
 ```bash
 suggest-commit
